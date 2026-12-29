@@ -6,6 +6,8 @@ function App() {
     <>
       <h1>Code Step by Step</h1>
       <h2>React github actions</h2>
+      <h3>Mradul Jain</h3>
+      <h4>Please like and subscribe</h4>
     </>
   )
 }
